@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Giới thiệu bản thân - Nguyễn Văn Bân</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="card">
+    <header class="profile">
+      <img src="avatar.jpg" alt="Ảnh chân dung Nguyễn Văn Bân" />
+      <div>
+        <h1>Nguyễn Văn Bân</h1>
+        <p>
+          Xin chào mọi người, mình là Nguyễn Văn Bân, sinh viên năm 1 ngành Công nghệ thông tin
+          tại Trường Đại học Giao thông vận tải. Mình đến từ Ninh Bình. Mình khá cởi mở, thích
+          đọc sách, chơi thể thao, làm dự án nhóm và rất mong được làm quen, học hỏi thêm từ
+          thầy cô cũng như các bạn trong suốt chặng đường đại học.
+        </p>
+        <p>
+          <a href="ban2k811@gmail.com">Email</a> 
+           <h2>ban2k811@gmail.com</h2>
+        </p>
+      </div>
+    </header>
+
+    <section>
+      <h2>Sở thích &amp; thế mạnh</h2>
+      <ul>
+        <li>Đọc sách</li>
+        <li>Chơi thể thao</li>
+        <li>Làm dự án nhóm</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Thông tin học tập</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Mục</th>
+            <th>Chi tiết</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Quê quán</td>
+            <td>Ninh Bình</td>
+          </tr>
+          <tr>
+            <td>Trường</td>
+            <td>Đại học Giao thông vận tải</td>
+          </tr>
+          <tr>
+            <td>Ngành / Khóa</td>
+            <td>Công nghệ thông tin — Năm 1</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section>
+      <h2>Liên hệ</h2>
+      <form onsubmit="event.preventDefault(); alert('Đã ghi nhận lời nhắn.');">
+        <label for="name">Họ tên</label>
+        <input id="name" type="text" required />
+
+        <label for="email">Email</label>
+        <input id="email" type="email" required />
+
+        <label for="msg">Lời nhắn</label>
+        <textarea id="msg" rows="3" required></textarea>
+
+        <button type="submit">Gửi</button>
+      </form>
+    </section>
+  </main>
+</body>
+</html>
